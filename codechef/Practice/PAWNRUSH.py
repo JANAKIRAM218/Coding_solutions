@@ -1,8 +1,12 @@
-// Problem: PAWNRUSH
+// Problem: Explained Solutions
 // Platform: codechef
 // Language: Python3​
 // Verdict: Accepted
-// URL: https://www.codechef.com/problems/PAWNRUSH
-// Solved on: 2026-11-27T06:55:21.259Z
+// URL: https://www.codechef.com/problems/PAWNRUSH?tab=submissions
+// Solved on: 2026-11-28T13:31:27.023Z
 
-// source not captured automatically - open the solution page and copy it manually
+n=int(input())
+if(n==2):
+    print(8-3)
+else:
+    print(8-n)
