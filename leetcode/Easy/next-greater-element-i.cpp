@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/next-greater-element-i/
-// Solved on: 2026-11-24T10:37:30.850Z
+// Solved on: 2026-11-30T05:26:35.997Z
 
 class Solution {
 public:
