@@ -2,8 +2,8 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19503332/
-// Solved on: 2026-12-03T06:20:41.403Z
+// URL: https://cses.fi/problemset/result/19503347/
+// Solved on: 2026-12-03T06:22:59.856Z
 
 #include<bits/stdc++.h>
 using namespace std;
@@ -18,7 +18,7 @@ int main() {
     }
     int ans[n];
     for(int i=0;i<n;i++){
-        while(!stk.empty() &&  arr[stk.top()]> arr[i]){
+        while(!stk.empty() &&  arr[stk.top()]>=arr[i]){
             stk.pop();
         }
         if(!stk.empty()){
