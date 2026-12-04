@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/longest-substring-without-repeating-characters/
-// Solved on: 2026-12-04T09:25:25.718Z
+// Solved on: 2026-12-04T09:26:07.726Z
 
 class Solution {
 public:
@@ -17,9 +17,9 @@ public:
         mp[s[j]]++;
         while(mp[s[j]]>1){
             mp[s[i]]--;
-            if(mp[s[i]]==0){
-                mp.erase(s[i]);
-            }
+            // if(mp[s[i]]==0){
+            //     mp.erase(s[i]);
+            // }
             i++;
         }
 
