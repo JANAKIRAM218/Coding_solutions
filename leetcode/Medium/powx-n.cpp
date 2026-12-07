@@ -1,11 +1,10 @@
 // Problem: Pow(x, n)
 // Platform: leetcode
-// Contest: Medium
 // Rating/Difficulty: Medium
-// Language: C++17
+// Language: cpp
 // Verdict: Accepted
-// URL: https://leetcode.com/problems/powx-n/description/
-// Solved on: 2026-11-16T06:10:23.724Z
+// URL: https://leetcode.com/problems/powx-n/
+// Solved on: 2026-12-07T05:21:17.081Z
 
 
 class Solution {
