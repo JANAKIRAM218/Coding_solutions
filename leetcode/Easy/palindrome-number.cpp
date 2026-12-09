@@ -4,31 +4,21 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/palindrome-number/
-// Solved on: 2026-11-18T04:30:17.859Z
+// Solved on: 2026-12-09T05:41:59.110Z
 
 class Solution {
 public:
     bool isPalindrome(int x) {
-        if(x==0){
-            return true;
+        if(x<0) return false;
+        long long  r=0;
+        int copy=x;
+        while(x>0){
+            int l=x%10;
+            r=r*10+l;
+            x=x/10;
         }
-        if(x<0 || x%10==0){
-            return false;
-        }
-        
-        int reversed=0;
-        while(x>reversed){
-            int last=x%10;
-             reversed=reversed*10+last;
-             x=x/10;
+        if(copy!=r) return false;
 
-        }
-        cout<<reversed<<endl;
-        if(reversed==x || reversed/10 ==x){
-            return true;
-        }
-        else{
-            return false;
-        }
+        return true;
     }
 };
