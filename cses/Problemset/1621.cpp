@@ -2,22 +2,7 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19440160/
-// Solved on: 2026-12-03T15:56:41.717Z
+// URL: https://cses.fi/problemset/result/19436377/
+// Solved on: 2026-12-11T05:13:47.050Z
 
-#include<bits/stdc++.h>
-using namespace std;
- 
-int main() {
-    int n;
-    cin>>n;
-    map<int,int>mp;
-    for(int i=0;i<n;i++){
-        int ele;
-        cin>>ele;
-        mp[ele]++;
-    }
-    cout<<mp.size()<<endl;
- 
-  return 0;
-}
+#include <bits/stdc++.h>using namespace std; int main() {    int n;    cin >> n;     vector<int> arr(n);     for (int i = 0; i < n; i++) {        cin >> arr[i];    }     sort(arr.begin(), arr.end());     int count = 0;     for (int i = 0; i < n; i++) {        if (i == 0 || arr[i] != arr[i - 1]) {            count++;        }    }     cout << count << endl;     return 0;}
