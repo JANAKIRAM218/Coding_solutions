@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/two-sum/
-// Solved on: 2026-12-17T23:30:50.894Z
+// Solved on: 2026-12-18T04:37:54.325Z
 
 class Solution {
 public:
