@@ -3,7 +3,7 @@
 // Language: unknown
 // Verdict: ACCEPTED
 // URL: https://cses.fi/problemset/result/19433739/
-// Solved on: 2026-11-26T10:16:17.671Z
+// Solved on: 2026-12-20T12:52:19.398Z
 
 #include<bits/stdc++.h>
 using namespace std;
