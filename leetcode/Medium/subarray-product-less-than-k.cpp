@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/subarray-product-less-than-k/
-// Solved on: 2026-12-09T10:56:58.127Z
+// Solved on: 2026-12-21T04:52:14.393Z
 
 class Solution {
 public:
@@ -13,9 +13,12 @@ public:
         int count=0;
         int i=0;
         int j=0;
+        if(k<=1){
+            return 0;
+        }
         while(j<nums.size()){
            product*=nums[j];
-           while(product>=k && i<=j){
+           while(i<nums.size() && product>=k){
             product/=nums[i];
             i++;
            }
