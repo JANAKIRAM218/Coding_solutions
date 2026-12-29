@@ -2,8 +2,8 @@
 // Platform: cses
 // Language: unknown
 // Verdict: ACCEPTED
-// URL: https://cses.fi/problemset/result/19727736/
-// Solved on: 2026-12-29T05:34:30.960Z
+// URL: https://cses.fi/problemset/result/19727740/
+// Solved on: 2026-12-29T05:35:17.479Z
 
 #include<bits/stdc++.h>
 using namespace std;
@@ -19,7 +19,7 @@ int main() {
     }
     vector<long long> prefix;
     prefix.push_back(0);
-    int sum=0;
+    long long sum=0;
     for(auto i:arr){
         sum+=i;
         prefix.push_back(sum);
